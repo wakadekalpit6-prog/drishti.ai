@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drishti AI - Blind Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Drishti AI 👁️</h1>
+        <p>दृष्टीहीन मित्रांसाठी स्मार्ट मदतनीस</p>
+        
+        <div class="video-wrap">
+            <video id="webcam" autoplay muted playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div id="output-box">
+            <h2 id="status">AI लोड होत आहे...</h2>
+        </div>
+        
+        <button id="start-btn">स्कॅनिंग सुरू करा</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+    <script src="script.js"></script>
+</body>
+</html>
